@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet"><title>Inscrição</title><link rel="icon" href="logo-ivc.png"><style>
+:root{--bg:#101827;--panel:#1f2b3a;--line:#34445a;--text:#f4f7fb;--muted:#9eafc4;--blue:#86aff6;--mint:#3be0b4;--amber:#ffc05c;--red:#ff8585}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px 'DM Sans',sans-serif;min-height:100vh}.topbar{height:80px;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 clamp(20px,5vw,70px);gap:50px;position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:12px;color:#9cbcff;font:700 16px Manrope,sans-serif;white-space:nowrap}.logo{height:42px;width:42px;border-radius:13px;background:#183867;color:#d8e7ff;display:grid;place-items:center}.topbar nav{display:flex;gap:8px;height:100%;align-items:center}.nav{border:0;background:none;color:#c4d1e1;padding:13px 17px;border-radius:12px}.nav.active,.nav:hover{background:#2c405f;color:#a6c7ff}.team{margin-left:auto;color:#c3cfe0;display:flex;align-items:center;gap:12px}.team span{height:38px;width:38px;border-radius:50%;background:#2b405f;display:grid;place-items:center;font-weight:700}.hamb{display:none;background:none;border:0;color:white;font-size:22px}.wrap{max-width:1420px;margin:auto;padding:36px clamp(20px,5vw,70px) 20px}.page{display:none}.page.active{display:block}.heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:25px}.heading small{color:#85aff6;font-weight:700;font-size:10px;letter-spacing:.17em}.heading h1{font:800 30px Manrope,sans-serif;letter-spacing:-1px;margin:5px 0}.heading p{color:#c0cde0;margin:0}.primary,.outline{border-radius:12px;padding:12px 17px;color:#f5f8ff;cursor:pointer;white-space:nowrap}.primary{background:#285a9d;border:1px solid #3269ad;font-weight:700}.primary:hover{background:#3472bf}.outline{background:transparent;border:1px solid var(--line)}.outline:hover{background:#ffffff0a}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-bottom:20px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;min-height:132px}.stat label{color:#bdcadb}.stat strong{font:800 30px Manrope,sans-serif;display:block;margin:9px 0 3px}.stat small{color:var(--muted)}.columns{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:18px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px;border-bottom:1px solid var(--line)}h2{font:700 16px Manrope,sans-serif;margin:0 0 3px}.panel-head p,.form-section p{color:var(--muted);margin:0;font-size:12px}.funnel{padding:12px 22px 17px}.frow{display:grid;grid-template-columns:175px 1fr 35px;gap:14px;align-items:center;padding:10px 0;color:#d2ddec;font-size:12px}.track{height:9px;background:#2d3b4f;border-radius:10px;overflow:hidden}.bar{height:100%;background:#83adf2;border-radius:10px}.count{text-align:right}.alerts{padding:16px;display:grid;gap:9px}.alert{display:flex;align-items:center;gap:12px;background:#443821;border-radius:12px;padding:13px}.alert.over{background:#422d34}.alert.good{background:#173e38}.alert i{font-style:normal;width:34px;height:34px;border-radius:10px;background:#202b3a;display:grid;place-items:center;color:var(--amber);font-weight:700}.alert.over i{color:var(--red)}.alert.good i{color:var(--mint)}.alert div{flex:1}.alert b{display:block;font-size:12px}.alert small{color:#c2ccda;font-size:11px}.alert strong{font:800 19px Manrope;color:var(--amber)}.alert.over strong{color:var(--red)}.alert.good strong{color:var(--mint)}.note{padding:14px;background:#173e38;color:var(--mint);border-radius:12px;font-size:12px;line-height:1.5}.bottom{margin-bottom:18px}.link{color:#a5c4fb;background:none;border:0;cursor:pointer}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:750px}th{text-align:left;color:#93a8c0;font-size:10px;text-transform:uppercase;letter-spacing:.06em;padding:13px 15px;border-bottom:1px solid var(--line)}td{padding:12px 15px;border-bottom:1px solid #34445a99;font-size:12px;color:#d9e3ef}tbody tr:last-child td{border:0}.person{display:flex;align-items:center;gap:9px;min-width:185px}.avatar{height:32px;width:32px;display:grid;place-items:center;border-radius:10px;background:#294260;color:#a8c8ff;font-weight:700;flex:none}.person b{display:block;color:#f1f5fa;font-size:12px}.person small{display:block;color:var(--muted);margin-top:3px;font-size:10px}.badge{background:#2d3d52;color:#d3dff0;padding:5px 8px;border-radius:20px;white-space:nowrap;font-size:10px}.badge.danger{background:#422c34;color:#ffbaba}.badge.warn{background:#453a25;color:#ffdc9c}.badge.good{background:#1b403b;color:#93eed9}.edit{border:1px solid var(--line);background:#26364b;color:#b5cffb;border-radius:8px;padding:5px 8px;cursor:pointer}.loading{text-align:center;padding:90px;color:var(--muted)}.hide{display:none!important}.filters{display:flex;gap:9px;padding:17px}.filters input,.filters select,.form input,.form select{height:42px;background:#172333;border:1px solid #3a4b61;color:#ecf2fa;border-radius:9px;padding:0 11px;outline:none}.filters input{flex:1;min-width:180px}.filters select{min-width:140px}.meta{display:flex;justify-content:space-between;padding:0 18px 12px;color:var(--muted);font-size:11px}.wide{min-width:1040px}.empty{text-align:center;padding:40px;color:var(--muted)}.form{padding:0 24px}.form-section{padding:23px 0;border-bottom:1px solid var(--line)}.form-section h2{margin-bottom:4px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}.grid label{display:grid;gap:7px;color:#c8d4e3;font-size:12px}.grid label i{color:var(--amber);font-style:normal}.grid input,.grid select{width:100%}.grid input[readonly]{color:#9cadc3}.span2{grid-column:span 2}.form-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:17px 0}.form-actions span{margin-right:auto;color:var(--mint);font-size:12px}footer{display:flex;justify-content:space-between;color:#71839a;font-size:10px;padding:17px 3px}#toast{position:fixed;bottom:24px;right:24px;z-index:9;background:#20493c;color:#d0fff1;padding:13px 17px;border-radius:11px;opacity:0;transition:.2s;pointer-events:none}#toast.show{opacity:1}#toast.error{background:#4a2d34;color:#ffd4d4}
+@media(max-width:1000px){.topbar{gap:20px}.stats{grid-template-columns:repeat(2,1fr)}.columns{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.topbar{height:66px;padding:0 16px;gap:10px}.brand{font-size:13px}.logo{width:36px;height:36px}.team{display:none}.hamb{display:block;margin-left:auto}.topbar nav{display:none;position:absolute;top:65px;left:0;right:0;height:auto;padding:8px;background:var(--panel);border-bottom:1px solid var(--line)}.topbar nav.open{display:grid}.nav{text-align:left}.wrap{padding:23px 15px}.heading{align-items:flex-start;flex-direction:column}.heading .primary,.heading .outline{width:100%}.heading h1{font-size:26px}.heading p{font-size:12px}.stats{gap:9px}.stat{padding:14px;min-height:110px}.stat label{font-size:11px}.stat strong{font-size:24px}.stat small{font-size:10px}.panel-head{padding:16px}.panel-head .outline{font-size:10px;padding:9px}.funnel{padding:9px 14px}.frow{grid-template-columns:115px 1fr 25px;gap:8px;font-size:10px}.alerts{padding:12px}.filters{display:grid;grid-template-columns:1fr 1fr;padding:12px}.filters input{grid-column:1/-1;min-width:0}.filters select{min-width:0;width:100%;font-size:11px}.form{padding:0 15px}.form-section{padding:19px 0}.grid{grid-template-columns:1fr;gap:13px}.span2{grid-column:auto}.form-actions{flex-wrap:wrap}.form-actions span{width:100%}footer{gap:10px}footer span:last-child{text-align:right}}
+</style>
+<style>
+/* Acréscimos da catequese */
+.oficial{background:#fff;color:#111;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:14px clamp(16px,5vw,70px)}
+.oficial img{height:clamp(56px,11vw,92px);width:auto}
+.oficial div{display:grid;text-align:center;font-family:"Times New Roman",Times,serif;font-size:clamp(13px,2.4vw,19px);line-height:1.3}
+.logo img{height:30px;width:auto}.logo{background:#fff}
+.form textarea{width:100%;min-height:96px;background:#172333;border:1px solid #3a4b61;color:#ecf2fa;border-radius:9px;padding:10px 11px;outline:none;font:inherit;resize:vertical}
+.grid label textarea{width:100%}.span4{grid-column:1/-1}
+.form input:focus,.form select:focus,.form textarea:focus,.filters input:focus,.filters select:focus{border-color:#86aff6;box-shadow:0 0 0 3px #86aff633}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{display:flex;align-items:center;gap:9px;background:#172333;border:1px solid #3a4b61;border-radius:12px;padding:12px 15px;cursor:pointer;color:#dbe5f2;min-height:46px;font-size:13px}
+.chip input{width:18px;height:18px;accent-color:#86aff6;margin:0}
+.chip:has(input:checked){border-color:#86aff6;background:#20385a;color:#fff}
+.sub-q{margin:18px 0 0;color:#c8d4e3;font-size:12px}
+.req{color:var(--amber);font-style:normal}
+.erro{color:var(--red)!important}
+.done{text-align:center;padding:60px 20px;display:grid;gap:14px;justify-items:center}
+.done .ok{width:72px;height:72px;border-radius:50%;background:#173e38;color:var(--mint);display:grid;place-items:center;font:800 34px Manrope,sans-serif}
+.done h1{font:800 28px Manrope,sans-serif;margin:0}.done p{color:#c0cde0;margin:0;max-width:46ch}
+.wa{background:#1f8f55!important;border-color:#25a865!important;text-decoration:none;display:inline-block}
+.danger-btn{border-radius:12px;padding:12px 17px;background:#4a2d34;border:1px solid #6b3a44;color:#ffd4d4;cursor:pointer}
+.sub{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.mini{padding:5px 8px;font-size:11px;border-radius:8px;text-decoration:none}
+.cfg-row{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0}
+.copy{display:flex;gap:8px}.copy input{flex:1}
+@media(max-width:700px){.oficial{gap:8px}.chip{flex:1 1 45%}.cfg-row{grid-template-columns:1fr}}
+</style></head>
+<body>
+<div class="oficial"><img src="brasao-diocese.jpg" alt="Brasão da Diocese de Parnaíba"><div><strong>DIOCESE DE PARNAÍBA</strong><strong>PARÓQUIA SAGRADO CORAÇÃO DE JESUS</strong><strong>INICIAÇÃO À VIDA CRISTÃ</strong></div><img src="logo-ivc.png" alt="Logo da Iniciação à Vida Cristã"></div>
+<main class="wrap">
+<section id="fichaPage" class="page active">
+ <div class="heading"><div><small>CATEQUESE · INSCRIÇÃO</small><h1>Ficha de inscrição do catequizando(a)</h1><p>Preencha a ficha para participar da catequese. Seus dados ficam visíveis apenas para a coordenação.</p></div></div>
+ <form id="ficha" class="panel form" novalidate>
+  <input type="text" name="site" id="site" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+  <div class="form-section"><h2>01　O catequizando(a) é <i class="req">*</i></h2><p>Escolha a faixa da turma.</p>
+   <div class="chips">
+    <label class="chip"><input type="radio" name="Faixa" value="Criança">Criança</label>
+    <label class="chip"><input type="radio" name="Faixa" value="Jovem">Jovem</label>
+    <label class="chip"><input type="radio" name="Faixa" value="Adulto">Adulto</label>
+   </div></div>
+  <div class="form-section"><h2>02　Dados pessoais</h2><p>Informações de contato e endereço.</p>
+   <div class="grid">
+    <label class="span2">Nome completo <i>*</i><input name="Nome" id="nome" autocomplete="name"></label>
+    <label>Data de nascimento <i>*</i><input name="Nascimento" id="nasc" type="date"></label>
+    <label>WhatsApp <i>*</i><input name="WhatsApp" id="zap" type="tel" inputmode="tel" placeholder="(00) 00000-0000"></label>
+    <label class="span2">Rua<input name="Rua"></label>
+    <label>Número<input name="Número" inputmode="numeric"></label>
+    <label>Bairro<input name="Bairro"></label>
+    <label class="span2">Cidade<input name="Cidade"></label>
+    <label class="span2">Nome da mãe<input name="Mãe"></label>
+    <label class="span2">Nome do pai<input name="Pai"></label>
+    <label class="span4 hide" id="respBox">Nome dos responsáveis (criança ou jovem)<input name="Responsáveis"></label>
+   </div></div>
+  <div class="form-section"><h2>03　Sacramentos</h2><p>Pode marcar mais de um.</p>
+   <p class="sub-q">Qual sacramento você busca? <i class="req">*</i></p>
+   <div class="chips">
+    <label class="chip"><input type="checkbox" name="Sacramentos buscados" value="Batismo">Batismo</label>
+    <label class="chip"><input type="checkbox" name="Sacramentos buscados" value="Primeira Eucaristia">Primeira Eucaristia</label>
+    <label class="chip"><input type="checkbox" name="Sacramentos buscados" value="Crisma">Crisma</label>
+    <label class="chip"><input type="checkbox" name="Sacramentos buscados" value="Matrimônio">Matrimônio</label>
+   </div>
+   <p class="sub-q">Possui algum sacramento? <i class="req">*</i></p>
+   <div class="chips">
+    <label class="chip"><input type="radio" name="Possui sacramento" value="Sim">Sim</label>
+    <label class="chip"><input type="radio" name="Possui sacramento" value="Não">Não</label>
+   </div>
+   <div id="recBox" class="hide"><p class="sub-q">Se sim, quais?</p>
+    <div class="chips">
+     <label class="chip"><input type="checkbox" name="Já recebeu" value="Batismo">Batismo</label>
+     <label class="chip"><input type="checkbox" name="Já recebeu" value="Primeira Eucaristia">Primeira Eucaristia</label>
+     <label class="chip"><input type="checkbox" name="Já recebeu" value="Crisma">Crisma</label>
+     <label class="chip"><input type="checkbox" name="Já recebeu" value="Matrimônio">Matrimônio</label>
+    </div></div>
+   <div class="grid hide" id="batBox">
+    <label class="span2">Onde foi seu batizado?<input name="Local do batismo" placeholder="Paróquia e cidade"></label>
+    <label>Quando foi seu batizado?<input name="Data do batismo" type="date"></label>
+    <label>Padrinhos<input name="Padrinhos"></label>
+   </div></div>
+  <div class="form-section"><h2>04　Sobre você</h2><p>Conte um pouco para a coordenação.</p>
+   <div class="grid">
+    <label class="span4">Por que você está buscando a catequese?<textarea name="Por que busca a catequese"></textarea></label>
+    <label class="span4">Alguma observação?<textarea name="Observação do inscrito" placeholder="Saúde, horários, necessidades especiais…"></textarea></label>
+   </div></div>
+  <div class="form-actions"><span id="msg"></span><button type="submit" id="enviar" class="primary">Concluir inscrição</button></div>
+ </form>
+</section>
+<section id="okPage" class="page">
+ <div class="panel done">
+  <div class="ok">✓</div>
+  <h1>Inscrição recebida!</h1>
+  <p id="okTexto">Agora entre no grupo da sua turma de catequese no WhatsApp.</p>
+  <a id="okWa" class="primary wa hide" href="#" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
+  <p id="okCodigo" class="sub"></p>
+  <button type="button" class="outline" id="nova">Fazer outra inscrição</button>
+ </div>
+</section>
+<footer>Paróquia Sagrado Coração de Jesus <span>Iniciação à Vida Cristã</span></footer>
+</main>
+<div id="toast"></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},f=$('ficha');
+var APP='https://script.google.com/macros/s/AKfycby_OP6V5Z2KR_pAzgyDHOHOZ7mP-TbdzSO1xFEchOYv3lSlZfNMVGb5hic2XYEAlrutIg/exec';
+// credentials:'omit' = envia sem as contas Google do aparelho, que causavam o erro "Não foi possível abrir o arquivo"
+function envia(o){return fetch(APP,{method:'POST',credentials:'omit',body:JSON.stringify(o)}).then(function(r){return r.json()}).catch(function(){throw new Error('Sem conexão com o sistema. Confira a internet e tente de novo.')}).then(function(r){if(r.erro)throw new Error(r.erro);return r})}
+function marcado(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
+function todos(n){return Array.prototype.map.call(f.querySelectorAll('input[name="'+n+'"]:checked'),function(e){return e.value})}
+function ui(){var fx=marcado('Faixa'),sim=marcado('Possui sacramento')==='Sim',bat=sim&&todos('Já recebeu').indexOf('Batismo')>=0;
+ $('respBox').classList.toggle('hide',!(fx==='Criança'||fx==='Jovem'));$('recBox').classList.toggle('hide',!sim);$('batBox').classList.toggle('hide',!bat)}
+f.addEventListener('change',ui);
+$('zap').addEventListener('input',function(e){var d=e.target.value.replace(/\D/g,'').slice(0,11),v=d;if(d.length>2)v='('+d.slice(0,2)+') '+d.slice(2);if(d.length>6)v='('+d.slice(0,2)+') '+d.slice(2,d.length>10?7:6)+'-'+d.slice(d.length>10?7:6);e.target.value=v});
+function erro(t,el){$('msg').textContent=t;$('msg').classList.add('erro');toast(t,true);if(el)el.focus();return false}
+function valida(o){
+ if(!o['Faixa'])return erro('Marque se é criança, jovem ou adulto.');
+ if(String(o['Nome']).trim().length<3)return erro('Informe o nome completo.',$('nome'));
+ if(!o['Nascimento'])return erro('Informe a data de nascimento.',$('nasc'));
+ if(String(o['WhatsApp']).replace(/\D/g,'').length<10)return erro('Informe um WhatsApp com DDD.',$('zap'));
+ if(!o['Sacramentos buscados'].length)return erro('Marque pelo menos um sacramento que você busca.');
+ if(!o['Possui sacramento'])return erro('Responda se possui algum sacramento.');
+ if(o['Possui sacramento']==='Sim'&&!o['Já recebeu'].length)return erro('Marque quais sacramentos já recebeu.');
+ return true}
+f.addEventListener('submit',function(e){
+ e.preventDefault();$('msg').textContent='';$('msg').classList.remove('erro');
+ var o={};new FormData(f).forEach(function(v,k){o[k]=v});
+ o['Faixa']=marcado('Faixa');o['Possui sacramento']=marcado('Possui sacramento');
+ o['Sacramentos buscados']=todos('Sacramentos buscados');o['Já recebeu']=o['Possui sacramento']==='Sim'?todos('Já recebeu'):[];
+ if(!valida(o))return;
+ var b=$('enviar');b.disabled=true;b.textContent='Enviando…';
+ envia(o).then(function(r){
+   b.disabled=false;b.textContent='Concluir inscrição';f.reset();ui();
+   var w=r&&r.whatsapp;$('okWa').classList.toggle('hide',!w);if(w)$('okWa').href=w;
+   $('okTexto').textContent=w?'Agora entre no grupo da sua turma de catequese no WhatsApp.':'A coordenação vai enviar o link do grupo da sua turma pelo WhatsApp.';
+   $('okCodigo').textContent=r&&r.id?'Código da inscrição: '+r.id:'';
+   $('fichaPage').classList.remove('active');$('okPage').classList.add('active');window.scrollTo(0,0);
+ }).catch(function(err){
+   b.disabled=false;b.textContent='Concluir inscrição';erro(err&&err.message?err.message:'Não foi possível enviar agora. Tente de novo.');
+ });
+});
+$('nova').onclick=function(){$('okPage').classList.remove('active');$('fichaPage').classList.add('active');window.scrollTo(0,0)};
+function toast(s,e){var t=$('toast');t.textContent=s;t.classList.toggle('error',!!e);t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3200)}
+window.toast=toast;
+})();
+</script>
+</body></html>
