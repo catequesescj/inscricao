@@ -87,6 +87,7 @@
     <label class="span4">Por que você está buscando a catequese?<textarea name="Por que busca a catequese"></textarea></label>
     <label class="span4">Alguma observação?<textarea name="Observação do inscrito" placeholder="Saúde, horários, necessidades especiais…"></textarea></label>
    </div></div>
+  <div class="form-section hide" id="extrasBox"><h2>05　Outras informações</h2><p>Complete os dados abaixo.</p><div class="grid" id="extras"></div></div>
   <div class="form-actions"><span id="msg"></span><button type="submit" id="enviar" class="primary">Concluir inscrição</button></div>
  </form>
 </section>
@@ -130,6 +131,7 @@ f.addEventListener('submit',function(e){
  var o={};new FormData(f).forEach(function(v,k){o[k]=v});
  o['Faixa']=marcado('Faixa');o['Possui sacramento']=marcado('Possui sacramento');
  o['Sacramentos buscados']=todos('Sacramentos buscados');o['Já recebeu']=o['Possui sacramento']==='Sim'?todos('Já recebeu'):[];
+ o.extras={};f.querySelectorAll('[data-campo]').forEach(function(e){o.extras[e.dataset.campo]=e.value});
  if(!valida(o))return;
  var b=$('enviar');b.disabled=true;b.textContent='Enviando…';
  envia(o).then(function(r){
@@ -145,6 +147,12 @@ f.addEventListener('submit',function(e){
 $('nova').onclick=function(){$('okPage').classList.remove('active');$('fichaPage').classList.add('active');window.scrollTo(0,0)};
 function toast(s,e){var t=$('toast');t.textContent=s;t.classList.toggle('error',!!e);t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3200)}
 window.toast=toast;
+// Campos criados pela coordenação. Se não carregarem, a ficha continua funcionando sem eles.
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+envia({acao:'campos'}).then(function(r){var l=r.campos||[];if(!l.length)return;
+ $('extras').innerHTML=l.map(function(x){var a=' data-campo="'+esc(x.nome)+'"';
+  return '<label class="'+(x.tipo==='longo'?'span4':'span2')+'">'+esc(x.nome)+(x.tipo==='longo'?'<textarea'+a+'></textarea>':x.tipo==='lista'?'<select'+a+'><option value="">Selecione</option>'+x.opcoes.map(function(o){return '<option>'+esc(o)+'</option>'}).join('')+'</select>':'<input'+a+(x.tipo==='data'?' type="date"':'')+'>')+'</label>'}).join('');
+ $('extrasBox').classList.remove('hide')}).catch(function(){});
 })();
 </script>
 </body></html>
